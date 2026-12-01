@@ -257,6 +257,10 @@ node _scripts/build.mjs      # na raiz do repositório (Node 18+; sem npm instal
   (Reforma Tributária): escrito à mão, PR #2 aprovado pelo dono (Merge 26/10, `3fe8b82`); conferido no ar
   (post, lista do blog, Novidades da home e sitemap). Tem data de validade: depois de 30/10/2026, pensar em
   atualizar (`atualizado:`) para a janela de março/2027 ou tirar do destaque.
+- **01/12/2026 — post de 16/11 (fim do regime de caixa) atualizado** (`atualizado: 2026-12-01`): a seção sobre as notas de
+  2026 não pagas agora traz a regra da Resolução CGSN 196/2026 (art. 144-C: o que falta receber em 31/12/2026 entra na
+  apuração de dezembro/2026, DAS de 20/01/2027, sem nova tributação no recebimento), com link para o post de 30/11 e a
+  notícia da Receita de 24/11/2026 nas Fontes. Vai por PR "Blog: atualização…".
 - ✅ **26/10/2026 — rotina consertada** (com o OK do João): `Boaretto-JAB/prospera-landing` incluído nas
   **fontes** da rotina (por isso ela agora consegue dar push), texto sem o passo `add_repo`, "o João aprova"
   e, se o push/PR falhar, o resumo começa com **"FALHOU:"**. Validada com "Rodar agora".

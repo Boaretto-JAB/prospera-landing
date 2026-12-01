@@ -3,6 +3,7 @@ titulo: Fim do regime de caixa no Simples: o que muda em 2027
 resumo: A partir de 2027, o Simples passa a tributar a receita na emissão da nota, e não quando o cliente paga. Veja quem é afetado e o que fazer antes de dezembro.
 data: 2026-11-16
 categoria: Simples Nacional
+atualizado: 2026-12-01
 ---
 Na sexta-feira, 13/11, a Receita Federal atualizou o **PGDAS-D** (o programa onde se calcula o DAS, a guia única do Simples) para a Reforma Tributária. A mudança mais importante: **a partir de 1º de janeiro de 2027, o regime de caixa deixa de existir no Simples Nacional**. Se a sua empresa paga o imposto só quando o cliente paga a nota, é com você. Se ela já apura pela emissão da nota, quase nada muda, mas há um detalhe novo no DAS de novembro que vale conhecer.
 
@@ -31,7 +32,7 @@ Esse é o ponto que mais preocupa quem está no regime de caixa hoje.
 
 A regra em vigor em 2026 (Resolução CGSN nº 140/2018, art. 20, inciso II, alínea "b") diz que, quando a empresa **volta ao regime de competência**, a receita já faturada e **ainda não recebida** entra na base de cálculo **no último mês do regime de caixa**. Lida ao pé da letra para esta virada, isso aponta para a apuração de **dezembro de 2026**, cujo DAS vence em **20 de janeiro de 2027**.
 
-Só que a própria Resolução 190/2026 revoga esse artigo a partir de 2027, e **a Receita ainda não publicou uma orientação específica** sobre como tratar esses valores na passagem de um ano para o outro. Por isso, há leituras diferentes entre especialistas. Até sair uma orientação oficial, o mais prudente é **contar com a possibilidade de pagar, em janeiro de 2027, o imposto sobre tudo o que foi faturado e ainda não recebido**, e planejar o caixa para isso.
+> **Atualização de 01/12/2026:** a dúvida foi resolvida. A **Resolução CGSN nº 196/2026** (Diário Oficial de 24/11/2026) incluiu o art. 144-C na Resolução CGSN nº 140/2018: quem usa o regime de caixa em 2026 deve somar **tudo o que ainda tiver a receber em 31/12/2026**, **inclusive parcelas que ainda não venceram**, na **apuração de dezembro de 2026**, com o DAS vencendo em **20/01/2027**. Quando esse dinheiro entrar em 2027, ele **não é tributado de novo**. Explicamos a regra, com exemplo, no [post de 30/11](/blog/resolucao-cgsn-196-simples-nacional-2027.html).
 
 ## Novidade no DAS de novembro: folha dos últimos 12 meses
 
@@ -51,7 +52,7 @@ Segundo a Receita, esses dados serão usados para calcular as **alíquotas do IB
 ## O que fazer agora
 
 - **Descubra o seu regime de 2026.** Não sabe se a empresa está no caixa ou na competência? Pergunte à sua contabilidade.
-- **Faça a lista do que você tem a receber** de notas emitidas em 2026. Ela é a base para estimar o imposto que pode cair em janeiro de 2027.
+- **Faça a lista do que você tem a receber** de notas emitidas em 2026. Se a empresa está no regime de caixa, essa lista é a base do imposto que vai no DAS de 20/01/2027.
 - **Separe uma reserva** para o DAS de janeiro e, de 2027 em diante, para pagar o imposto antes de receber.
 - **Reveja prazos e condições de venda:** prazos longos, parcelamentos e descontos para pagamento antecipado mudam de peso com essa regra.
 - **Confira a folha e o pró-labore** dos últimos 12 meses: eles passam a ser informados por todas as empresas no DAS de novembro e de dezembro.
@@ -69,3 +70,4 @@ Se você está no regime de caixa ou vende a prazo, vale conversar **antes de fe
 - [Receita Federal (base de Normas) — Resolução CGSN nº 140/2018 (art. 20, II, "b": receita não recebida no retorno à competência)](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/92278) — consultado em 16/11/2026
 - [Receita Federal — Solução de Consulta Cosit nº 102/2026 (transcreve o art. 20 da Resolução CGSN nº 140/2018), cópia publicada pela Fenacon](https://fenacon.org.br/wp-content/uploads/2026/07/SC-Cosit-no-102-2026.pdf) — consultado em 16/11/2026
 - [Fenacon — "Regime de caixa deixará de ser utilizado na apuração do Simples Nacional" (08/09/2026)](https://fenacon.org.br/noticias/regime-de-caixa-deixara-de-ser-utilizado-na-apuracao-do-simples-nacional/) — consultado em 16/11/2026
+- [Receita Federal — "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária" (24/11/2026)](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria) — consultado em 01/12/2026
